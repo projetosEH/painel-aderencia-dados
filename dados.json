@@ -1,5 +1,5 @@
 {
- "snapshotDate": "12/10/2026",
+ "snapshotDate": "19/10/2026",
  "projetos": [
   "HCB",
   "HEAPA",
@@ -12,7 +12,8 @@
   "SCBH",
   "HSSM",
   "HNSG",
-  "FSFA"
+  "FSFA",
+  "HRTN"
  ],
  "pcolor": {
   "HCB": "#2DD4BF",
@@ -26,7 +27,8 @@
   "SCBH": "#A3E635",
   "HSSM": "#F472B6",
   "HNSG": "#38BDF8",
-  "FSFA": "#C084FC"
+  "FSFA": "#C084FC",
+  "HRTN": "#818CF8"
  },
  "pstate": {
   "HCB": "RS",
@@ -40,7 +42,8 @@
   "SCBH": "MG",
   "HSSM": "RS",
   "HNSG": "MG",
-  "FSFA": "MG"
+  "FSFA": "MG",
+  "HRTN": "MG"
  },
  "estados": [
   "RS",
@@ -1726,7 +1729,7 @@
    "status": "Pendente",
    "ini": null,
    "fim": null,
-   "obs": "ACHADO NOVO (checagem 12/10/2026): planejado 11:00–17:00 pela 'Agenda 05/10 a 07/10.docx' (consultores Camila Maia e Samuel Nolasco), mas a planilha 'Controle de Projeto São Lucas - MH + NIR' (aba Registros, arquivo modificado em 07/10/2026 — após o snapshot de 05/10) registra para 05/10/2026 UMA Única linha (Camila, Visita enfermeiro) cujo campo Status não é 'Concluído' e sim o texto 'Visita prejudicada devido voo atrasado e realocado, consultora chegou as 19:30 na cidade'. Não há nenhuma linha de Visita médico (Samuel) nesse dia — diferente de 01/10, 06/10 e 07/10, que têm registros de ambos os consultores com status 'Concluído'. Sem evidência de cancelamento formal → status 'Pendente' (inconsistência), conforme regra. Horário real não confirmado (chegada à cidade somente às 19:30, fora da janela de horário útil); ini/fim deixados em branco por falta de horário real confiável — ponto para validação humana. Fonte: planilha 'Controle de Projeto São Lucas - MH + NIR', aba Registros, linha 05/10/2026.",
+   "obs": "RECONFERIDO em 19/10/2026 (recheck solicitado) — inconsistência PERSISTE, nada resolvido. Planilha 'Controle de Projeto São Lucas - MH + NIR' (aba 'Registros', arquivo modificado em 16/10/2026 — portanto já reconferido após a última checagem) continua mostrando, para 05/10/2026, UMA ÚNICA linha LRV: Responsável 'Camila', Modalidade 'Visita enfermeiro', campo Status em branco (não 'Concluído') e Descrição com o texto 'Visita prejudicada devido voo atrasado e realocado, consultora chegou as 19:30 na cidade'. Segue sem NENHUMA linha de 'Visita médico' (Samuel) nesse dia — diferente de 01/10, 06/10 e 07/10, que têm registros de ambos os consultores com Status 'Concluído'. O documento-fonte 'Agenda 05/10 a 07/10.docx' também não mudou: mesmo título (com os mesmos espaços no início), mesmo cabeçalho (Período da agenda '08h às 17h', Data de emissão '30/09/2026') e mesma tabela interna do dia 05/10 (11:00–12:00, 12:00–13:00, 13:30–14:30, 15:00–17:00 → janela 11:00–17:00 prevista). Sem evidência de cancelamento formal nem de conclusão da visita → status mantido 'Pendente', conforme regra (inconsistência de dado, não visita cancelada). Horário real segue não confiável para preencher ini/fim (chegada à cidade somente às 19:30, fora da janela de horário útil); ini/fim mantidos em branco. Ponto para validação humana (confirmar com a consultora/gestão se a visita de 05/10 foi remarcada, parcialmente realizada fora do horário ou deve ser formalmente marcada como cancelada na planilha).",
    "url": "https://drive.google.com/file/d/1Ka5rmTXib4kSNuYXt7cBkFQ4ou8cKzo9/view"
   },
   {
@@ -1754,30 +1757,30 @@
    "mes": "Outubro",
    "data": "19/10",
    "status": "Planejada",
-   "ini": null,
-   "fim": null,
-   "obs": "Cronograma Outubro/26: período [19/10 a 21/10], consultores Camila, Samuel e Vinicius Sabedot. Só cronograma mensal — agenda detalhada ainda não emitida.",
-   "url": "https://drive.google.com/file/d/1LUPMYjmK_b0tQoSCJ77nVy9tj09n_Mye/view"
+   "ini": "11:00",
+   "fim": "17:00",
+   "obs": "Agenda semanal detalhada 'Agenda 19/10 a 22/10.docx' emitida (consultores Camila Maia e Samuel Nolasco) substitui a estimativa anterior (só Cronograma mensal, sem horário). Dia [19/10/2026] Segunda-feira, tabela interna: Início 11:00 (Acompanhamento da rotina operacional da equipe MH/NIR) a Fim 17:00 (Huddle institucional, bloco 16:00–17:00). Hoje é 19/10/2026 — visita em curso/ainda não confirmada como concluída; status mantido 'Planejada' para checagem central de calendário.",
+   "url": "https://drive.google.com/file/d/1k1Nq_lswxGM61xgIcx_xD6L1j9AJrhWq/view"
   },
   {
    "projeto": "LRV",
    "mes": "Outubro",
    "data": "20/10",
    "status": "Planejada",
-   "ini": null,
-   "fim": null,
-   "obs": "Ver observação de 19/10 — mesmo documento (Cronograma Outubro/26).",
-   "url": "https://drive.google.com/file/d/1LUPMYjmK_b0tQoSCJ77nVy9tj09n_Mye/view"
+   "ini": "07:30",
+   "fim": "17:00",
+   "obs": "Ver observação de 19/10 — mesmo documento ('Agenda 19/10 a 22/10.docx'). Dia [20/10/2026] Terça-feira: Manhã 07:30–12:00 + Tarde 14:00–17:00 → Início 07:30, Fim 17:00. Substitui estimativa anterior (só Cronograma mensal, sem horário).",
+   "url": "https://drive.google.com/file/d/1k1Nq_lswxGM61xgIcx_xD6L1j9AJrhWq/view"
   },
   {
    "projeto": "LRV",
    "mes": "Outubro",
    "data": "21/10",
    "status": "Planejada",
-   "ini": null,
-   "fim": null,
-   "obs": "Ver observação de 19/10 — mesmo documento (Cronograma Outubro/26).",
-   "url": "https://drive.google.com/file/d/1LUPMYjmK_b0tQoSCJ77nVy9tj09n_Mye/view"
+   "ini": "08:00",
+   "fim": "16:00",
+   "obs": "Ver observação de 19/10 — mesmo documento ('Agenda 19/10 a 22/10.docx'). Dia [21/10/2026] Quarta-feira: Manhã 08:00–12:00 + Tarde 14:00–16:00 (Reunião de alinhamento do projeto — Sabedot, Gabriela e Alexandra) → Início 08:00, Fim 16:00. Substitui estimativa anterior (só Cronograma mensal, sem horário).",
+   "url": "https://drive.google.com/file/d/1k1Nq_lswxGM61xgIcx_xD6L1j9AJrhWq/view"
   },
   {
    "projeto": "HBB",
@@ -2974,20 +2977,20 @@
    "mes": "Outubro",
    "data": "22/10",
    "status": "Planejada",
-   "ini": null,
-   "fim": null,
-   "obs": "Só cronograma mensal — consultoras Camila e Samuel. Mesmo documento.",
-   "url": "https://drive.google.com/file/d/15vY2Zz9CvMtsD67JK0KqT-TjhGSiWyFR/view"
+   "ini": "09:00",
+   "fim": "17:00",
+   "obs": "ATUALIZADO: agenda semanal detalhada 'Agenda semanal AJ 22 A 23/10.docx' encontrada na pasta '10- OUTUBRO' (não existia na varredura anterior, que só tinha o cronograma mensal para este período). Data de emissão declarada 14/10/2026; createdTime no Drive 15/10/2026 01:34 UTC; modifiedTime 16/10/2026 11:33 UTC — em cima do limite do snapshot anterior (16/10/2026), mas tratado como novidade pois nenhuma agenda semanal detalhada para 22-23/10 existia antes (padrão de upload tardio já visto no projeto). Tabela interna do dia 22/10 (Quinta): Manhã 09:00-10:00, 10:00-11:00, 11:00-12:00; Tarde 13:00-14:00, 14:30-15:30, 15:30-17:00 → primeiro horário 09:00, último 17:00. Campo de cabeçalho 'Período da agenda' é placeholder genérico ([Ex.: 08h às 17h]) e foi ignorado. Status mantido 'Planejada' (visita futura em relação a hoje, 19/10/2026), agora confirmada por agenda detalhada (consultores Camila Maia e Samuel Berni). Sem indício de cancelamento.",
+   "url": "https://drive.google.com/file/d/1MBwF6uwZV2-r3u9CQ88IixQ92V_LpEjf/view"
   },
   {
    "projeto": "AJ",
    "mes": "Outubro",
    "data": "23/10",
    "status": "Planejada",
-   "ini": null,
-   "fim": null,
-   "obs": "Ver observação de 22/10 — mesmo documento.",
-   "url": "https://drive.google.com/file/d/15vY2Zz9CvMtsD67JK0KqT-TjhGSiWyFR/view"
+   "ini": "07:30",
+   "fim": "17:00",
+   "obs": "ATUALIZADO: mesma agenda semanal detalhada 'Agenda semanal AJ 22 A 23/10.docx' (ver observação de 22/10 para detalhes de novidade/timing do arquivo). Tabela interna do dia 23/10 (Sexta): Manhã 07:30-09:00 (Café com MH), 09:00-10:00, 10:00-11:00, 11:00-12:00; Tarde 13:00-14:00, 15:00-16:00, 16:00-17:00 (14-15 sem atividade registrada) → primeiro horário 07:30, último 17:00. Status mantido 'Planejada' (visita futura em relação a hoje, 19/10/2026), agora confirmada por agenda detalhada. Sem indício de cancelamento.",
+   "url": "https://drive.google.com/file/d/1MBwF6uwZV2-r3u9CQ88IixQ92V_LpEjf/view"
   },
   {
    "projeto": "SCBH",
@@ -4004,20 +4007,20 @@
    "mes": "Outubro",
    "data": "21/10",
    "status": "Planejada",
-   "ini": null,
-   "fim": null,
-   "obs": "Só cronograma mensal (mesmo documento) — agenda detalhada ainda não emitida. Visitante: Enfª Lorena Vieira.",
-   "url": "https://drive.google.com/file/d/1TxfOVTJEdxEj1SHwQCRxP_9JNyAwYtz2/view"
+   "ini": "08:00",
+   "fim": "16:00",
+   "obs": "Atualizado: agenda detalhada agora emitida (doc '22. Agenda Visita CHSL Out.26.docx', criado 15/10/2026, modificado 16/10/2026) — antes só havia cronograma mensal placeholder (sem horários). Tabela interna do dia 21/10: primeira atividade 08h (acompanhamento operação in loco/altas/Huddle), última atividade 13:30-16h (Análise das oportunidades e apoio à melhoria dos processos). Visitante: Enfª Lorena Vieira. Ainda não ocorrida (hoje 19/10/2026).",
+   "url": "https://drive.google.com/file/d/1O9i6myiKSXoyJISqh6MeS-CWtDRpYTkE/view"
   },
   {
    "projeto": "SL",
    "mes": "Outubro",
    "data": "22/10",
    "status": "Planejada",
-   "ini": null,
-   "fim": null,
-   "obs": "Ver observação de 21/10 — mesmo documento.",
-   "url": "https://drive.google.com/file/d/1TxfOVTJEdxEj1SHwQCRxP_9JNyAwYtz2/view"
+   "ini": "08:00",
+   "fim": "12:00",
+   "obs": "Atualizado: agenda detalhada agora emitida (mesmo doc '22. Agenda Visita CHSL Out.26.docx'). Tabela interna do dia 22/10: primeira atividade 08h (operação in loco/altas/Huddle), última atividade 12h (Fechamento e próximos passos). Visitante: Enfª Lorena Vieira. Ainda não ocorrida (hoje 19/10/2026).",
+   "url": "https://drive.google.com/file/d/1O9i6myiKSXoyJISqh6MeS-CWtDRpYTkE/view"
   },
   {
    "projeto": "HBB",
@@ -4034,20 +4037,20 @@
    "mes": "Outubro",
    "data": "21/10",
    "status": "Planejada",
-   "ini": null,
-   "fim": null,
-   "obs": "Cronograma mensal Outubro/26, mesma fonte. Consultores: Viviane, Carla. Foco: Tutorias Temáticas, Tele Intensivismo, Transição do Cuidado.",
-   "url": "https://drive.google.com/file/d/1y1YYGOTrq0RH2SSuzyFR2QfMS4RKybCw/view"
+   "ini": "08:00",
+   "fim": "18:30",
+   "obs": "Agenda semanal detalhada emitida ('Agenda_semanal_UTI 21.10.docx', emissão 15/10/2026, criada 14/10 e modificada 16/10/2026 — após snapshot anterior de 12/10) encontrada por listagem direta sem filtro na pasta Semanal/10. outubro/26. Consultores Viviane Boneli, Carla Abich e Dra. Mara Julia Weiler. Foco UTI: Auditoria de dados, Round Multi, Tele Intensivismo, protocolos de sedoanalgesia/desmame ventilatório e LPP, Transição do Cuidado. Horário extraído da tabela interna: primeira atividade 08:00 (Auditoria de dados), última atividade 17:30–18:30 (Educação/Capacitação in loco Liderança na UTI) — bloco de educação aparece após o 'Fechamento da visita' (15:30–16:30) na própria tabela, por isso usado como horário final literal conforme critério de extração. Visita ainda futura em relação a hoje (19/10/2026); status mantido 'Planejada', mas agora com horários confirmados (substitui a linha placeholder anterior sem horário).",
+   "url": "https://drive.google.com/file/d/17K2AJqk1m1a-NG9hkFkdNG7XPW4jgi_W/view"
   },
   {
    "projeto": "HBB",
    "mes": "Outubro",
    "data": "22/10",
    "status": "Planejada",
-   "ini": null,
-   "fim": null,
-   "obs": "Cronograma mensal Outubro/26, mesma fonte. Consultores: Viviane, Carla. Foco: Tutorias Temáticas Tele Intensivismo, Transição do Cuidado.",
-   "url": "https://drive.google.com/file/d/1y1YYGOTrq0RH2SSuzyFR2QfMS4RKybCw/view"
+   "ini": "08:00",
+   "fim": "16:00",
+   "obs": "Agenda semanal detalhada emitida ('Agenda_semanal MH_ONCO 22.10.docx', emissão 16/10/2026, criada 15/10 e modificada 16/10/2026 — após snapshot anterior de 12/10) encontrada por listagem direta sem filtro na pasta Semanal/10. outubro/26. Consultores Viviane Boneli, Carla Abich e Dr. Vinícius Sabedot. Foco MH Onco: gerenciamento de pendências, ferramentas de Round e Safety Huddle, mapeamento de gargalos de alta, auditoria de prontuários/Plano Terapêutico. Horário extraído da tabela interna: primeira atividade 08:00, última atividade 15:30–16:00 (Fechamento da visita). Visita ainda futura em relação a hoje (19/10/2026); status mantido 'Planejada', mas agora com horários confirmados (substitui a linha placeholder anterior sem horário).",
+   "url": "https://drive.google.com/file/d/1yNG-x49kxD-Lcx_XdP_mNbnzwJXKwbin/view"
   },
   {
    "projeto": "HBB",
@@ -4113,10 +4116,10 @@
    "projeto": "SCBH",
    "mes": "Outubro",
    "data": "15/10",
-   "status": "Planejada",
+   "status": "Realizada",
    "ini": "08:30",
    "fim": "17:00",
-   "obs": "RESOLUÇÃO do ponto pendente de 05/10: agenda semanal dedicada emitida em 09/10/2026 ('Agenda Visita SCBH Out._15.10.docx'). Tabela interna: 08:30-17:00. Confirma visita de 1 dia separado (padrão histórico), não bloco de 2 dias. Corroborado por 3 linhas 'Planejado' na planilha Registros e pela pptx 'Reunião Direção 15.10' em edição até 11/10/2026. Nenhum documento de novembro/26 encontrado na listagem direta.",
+   "obs": "RESOLUÇÃO do ponto pendente de 05/10: agenda semanal dedicada emitida em 09/10/2026 ('Agenda Visita SCBH Out._15.10.docx'). Tabela interna: 08:30-17:00. Confirma visita de 1 dia separado (padrão histórico), não bloco de 2 dias. Corroborado por 3 linhas 'Planejado' na planilha Registros e pela pptx 'Reunião Direção 15.10' em edição até 11/10/2026. Nenhum documento de novembro/26 encontrado na listagem direta. Corrigido de 'Planejada' para 'Realizada' em 19/10/2026 (checagem de calendário, Passo 7): a visita já ocorreu — data anterior a hoje — horário real já confirmado, sem evidência de cancelamento no documento-fonte.",
    "url": "https://drive.google.com/file/d/1IvyuhATXiMj2GRG-5-KP5jtD7Cvd5YRe/view"
   },
   {
@@ -4135,18 +4138,18 @@
    "data": "27/10",
    "status": "Planejada",
    "ini": "08:00",
-   "fim": "17:00",
-   "obs": "Agenda semanal detalhada publicada (doc: Agenda_semanal_27.10.26.docx, createdTime e modifiedTime = 09/10/2026, pós-snapshot de 05/10). ATENÇÃO: cabeçalho do doc está incorreto/copiado do template de 06/10 ('Período: 06/10/2026', 'Período da agenda: 08h30min às 17:00h', 'Data de emissão: 29/09/2026'), mas o corpo traz explicitamente 'Dia 27/10/2026 — Terça-Feira' com tabela interna: primeiro bloco 08:00-08:30 (chegada) e último bloco 15:30-17:00 (fechamento) -> horário extraído da tabela interna: 08:00-17:00. Reunião de Andamento e Resultados prevista 11:00-12:00, corroborada pela ata 'out. 9, 2026 Operacional HSSM' (criada 09/10/2026: apresentação de resultados confirmada para 27/10 às 11h). Também confirmada na planilha de controle, aba Registros: múltiplos lançamentos em 27/10/2026, todos status 'Planejado'. Ainda não realizada (hoje é 12/10/2026).",
-   "url": "https://drive.google.com/file/d/10HEaiYs-yA3jCpJbGI1K1iCWifhJ7Xn6/view"
+   "fim": "16:30",
+   "obs": "CORREÇÃO: o arquivo 'Agenda_semanal_27.10.26.docx' foi revisado (modifiedTime agora 16/10/2026 13:11, pós-snapshot de 16/10 registrado anteriormente, que ainda carregava a versão com cabeçalho copiado do template de 06/10). Na versão atual o cabeçalho já está correto e consistente com o corpo: 'Período: 27/10/2026', 'Data de emissão: 16/10/2026', 'Porto Alegre, 16/10/2026' (a inconsistência sinalizada no registro anterior não existe mais nesta versão). Tabela interna: primeiro bloco 08:00-08:30 (chegada/alinhamento) e último bloco agora 15:30-16:30 'Fechamento da visita com alinhamentos das próximas etapas' — horário final mudou de 17:00 (versão anterior) para 16:30 (versão revisada). Reunião de Andamento e Resultados mantida das 10:00 às 11:00. Planilha de controle 'HSSM- SÃO SEBASTIÃO MÁRTIR' (aba Registros, lida por completo; arquivo modificado 19/10/2026) confirma múltiplos lançamentos em 27/10/2026 (Visita médico, Visita enfermeiro, Tutoria presencial, Reunião Diretiva 'Reunião de Resultados'), todos status 'Planejado' — sem evidência de cancelamento. Visita ainda não realizada (hoje é 19/10/2026).",
+   "url": "https://drive.google.com/file/d/10HEaiYs-yA3jCpJbGI1K1iCWifhJ7Xn6/view?usp=drivesdk"
   },
   {
    "projeto": "HNSG",
    "mes": "Outubro",
    "data": "15/10",
-   "status": "Planejada",
+   "status": "Realizada",
    "ini": "08:00",
    "fim": "17:00",
-   "obs": "Projeto HNSG renovado sob NOVO escopo/contrato — \"Apoio à implantação da Governança Clínica na UTI (Adulto e Pediátrico)\" — confirmado por ata \"out. 2, 2026 Alinhamento novo contrato - HNSG\" (Camila Maia, Emerson Hoffmann, Viviane Boneli). Início confirmado 15/10/2026; contrato com validade mínima de 6 meses (out/26 a mar/27). Agenda_semanal_15_10 HNSG.docx (emitido 08/10/2026): tabela interna 08:00 (Mapeamento dados EGA) a 17:00 (Mapeamento UTI Neo). Isso resolve a ausência de cronograma vista nas execuções de 28/09 e 05/10 — o projeto NIR antigo encerrou por volta de Set/2026, mas o HNSG seguiu ativo sob novo escopo.",
+   "obs": "Projeto HNSG renovado sob NOVO escopo/contrato — \"Apoio à implantação da Governança Clínica na UTI (Adulto e Pediátrico)\" — confirmado por ata \"out. 2, 2026 Alinhamento novo contrato - HNSG\" (Camila Maia, Emerson Hoffmann, Viviane Boneli). Início confirmado 15/10/2026; contrato com validade mínima de 6 meses (out/26 a mar/27). Agenda_semanal_15_10 HNSG.docx (emitido 08/10/2026): tabela interna 08:00 (Mapeamento dados EGA) a 17:00 (Mapeamento UTI Neo). Isso resolve a ausência de cronograma vista nas execuções de 28/09 e 05/10 — o projeto NIR antigo encerrou por volta de Set/2026, mas o HNSG seguiu ativo sob novo escopo. Corrigido de 'Planejada' para 'Realizada' em 19/10/2026 (checagem de calendário, Passo 7): a visita já ocorreu — data anterior a hoje — horário real já confirmado, sem evidência de cancelamento no documento-fonte.",
    "url": "https://drive.google.com/file/d/1hktW3IG_BEzilDIpinVQKE7H0-12OCFN/view"
   },
   {
@@ -4168,6 +4171,176 @@
    "fim": null,
    "obs": "Ver observação de 28/10 — mesmo documento (Cronograma Mensal Outubro HNSG.docx).",
    "url": "https://drive.google.com/file/d/1QKpFfYlmzNQDwN4dRdhkgTFNnNLAv9hd/view"
+  },
+  {
+   "projeto": "HRTN",
+   "mes": "Setembro",
+   "data": "14/09",
+   "status": "Realizada",
+   "ini": "09:00",
+   "fim": "17:00",
+   "obs": "Projeto HRTN (Hospital Risoleta Tolentino Neves, BH/MG) incorporado ao painel em 16/10/2026 — ausente da varredura ativa anterior (lista fixada em 9 projetos); histórico completo desde o início do projeto (setembro/2026) foi retroativamente mapeado. Pasta raiz no Drive: \"Hospital Risoleta Tolentino Neves / BH\" (id 1tyLjACPfhF4vNoQowMfWill0JMsBGmWz) → \"1. Painel do Projeto\" → \"Cronograma de Visitas\" → subpastas por mês (Setembro/Outubro/Novembro). Doc 'Agenda 14/09 docx' (emissão 09/09/2026). Tabela interna: Manhã 09:00–12:00 (Apresentação equipe MH, Kick-Off, Apresentação da Instituição) + Tarde 13:00–17:00 (Reconhecimento da enfermagem, Reconhecimento do NIR, Fechamento). Data já passada, sem evidência de cancelamento → Realizada.",
+   "url": "https://drive.google.com/file/d/1cZ7Camjz48Kfw_SVqPEbbTgnMlo_yViD/view"
+  },
+  {
+   "projeto": "HRTN",
+   "mes": "Setembro",
+   "data": "28/09",
+   "status": "Realizada",
+   "ini": "08:00",
+   "fim": "17:00",
+   "obs": "Doc 'Agenda 28/09 docx' (emissão 16/09/2026). Tabela interna: Manhã 08:00–12:00 (Apresentação da estrutura local, Mapeamento das Enfermarias x2, Mapeamento setor NIR) + Tarde 13:00–17:00 (Mapeamento do Bloco Cirúrgico, Mapeamento do Pronto Atendimento, Mapeamento NIR). Consultores: Camila Maia e Walter Perez. Data já passada, sem evidência de cancelamento → Realizada.",
+   "url": "https://drive.google.com/file/d/1-R-KgikTohqr5uCfpQrauDQ_p0q-yftP/view"
+  },
+  {
+   "projeto": "HRTN",
+   "mes": "Outubro",
+   "data": "07/10",
+   "status": "Realizada",
+   "ini": "08:00",
+   "fim": "17:00",
+   "obs": "Doc 'Agenda 07/10 docx' (emissão 02/10/2026). Tabela interna: Manhã 08:00–12:00 (Tracer/monitoramento do plantão, Tracer de capacidade instalada) + Tarde 13:00–17:00 (Tracer UTI, Tracer das internações). Confirmado também no Cronograma Mensal de Outubro (período 07/10, consultor Walter). Data já passada, sem evidência de cancelamento → Realizada.",
+   "url": "https://drive.google.com/file/d/1H-fV5oHbI3XtZ7GgGv40vh7wkVYE6G_T/view"
+  },
+  {
+   "projeto": "HRTN",
+   "mes": "Outubro",
+   "data": "14/10",
+   "status": "Realizada",
+   "ini": "08:00",
+   "fim": "16:30",
+   "obs": "Doc 'Agenda 14/10 docx' (emissão 08/10/2026). Tabela interna: Manhã 08:00–12:30 (Huddle Assistencial, Tracer de rotinas com Talita/Rafel/Alexandra) + Tarde 14:00–16:30 (Tracer de rotinas com Isabel/Leisilene) — sem bloco após 16:30; intervalo de almoço do dia foi maior que o padrão (12:30–14:00). Confirmado também no Cronograma Mensal de Outubro (período 14/10, consultores Walter, Camila e Viviane). Data já passada, sem evidência de cancelamento → Realizada.",
+   "url": "https://drive.google.com/file/d/1nkHUVsrvdgvibw88Dr177mgSxTzD-zTu/view"
+  },
+  {
+   "projeto": "HRTN",
+   "mes": "Outubro",
+   "data": "27/10",
+   "status": "Planejada",
+   "ini": null,
+   "fim": null,
+   "obs": "Só cronograma mensal ('Cronograma Outubro 2026 Risoleta.docx', emissão 11/09/2026) — agenda semanal detalhada ainda não emitida. Consultor previsto: Camila. Visita futura em relação a hoje (16/10/2026).",
+   "url": "https://drive.google.com/file/d/1MHhuq24Ri_8UkkU-CbleRv70lITWuVMZ/view"
+  },
+  {
+   "projeto": "HRTN",
+   "mes": "Novembro",
+   "data": "10/11",
+   "status": "Planejada",
+   "ini": null,
+   "fim": null,
+   "obs": "Só cronograma mensal ('Cronograma Novembro 2026 Risoleta.docx', emissão 14/10/2026) — agenda semanal detalhada ainda não emitida. Consultores previstos: Walter e Emerson. Foco: Workshop Gestão de Acesso — atuação do Núcleo Interno de Regulação, fortalecimento com a central de regulação e o CORE.",
+   "url": "https://drive.google.com/file/d/1Oz3xEG41b_upnJKs7Km_Xg4ljDLDrcMC/view"
+  },
+  {
+   "projeto": "HRTN",
+   "mes": "Novembro",
+   "data": "24/11",
+   "status": "Planejada",
+   "ini": null,
+   "fim": null,
+   "obs": "Só cronograma mensal ('Cronograma Novembro 2026 Risoleta.docx', emissão 14/10/2026) — agenda semanal detalhada ainda não emitida. Consultores previstos: Walter, Camila e André. Foco: apresentação do mapeamento situacional e plano de ação pós-diagnóstico.",
+   "url": "https://drive.google.com/file/d/1Oz3xEG41b_upnJKs7Km_Xg4ljDLDrcMC/view"
+  },
+  {
+   "projeto": "HBB",
+   "mes": "Novembro",
+   "data": "11/11",
+   "status": "Planejada",
+   "ini": null,
+   "fim": null,
+   "obs": "Cronograma mensal Novembro/26 ('Agenda_Mensal Nov.26 - HBB.docx', emissão 19/10/2026, pasta Mensal/11. Novembro — criada hoje, 19/10/2026). Consultoras Viviane, Carla. Foco: Round Multidisciplinar, Tele Intensivismo, Transição do Cuidado, Protocolos Clínicos, Cadeia Medicamentosa (UTI). Ainda sem agenda semanal detalhada (pasta Semanal/11. novembro/26 segue vazia).",
+   "url": "https://drive.google.com/file/d/1mQ8if8Qbo-oPrvhKpl_Jlur4CgSVn7qn/view"
+  },
+  {
+   "projeto": "HBB",
+   "mes": "Novembro",
+   "data": "12/11",
+   "status": "Planejada",
+   "ini": null,
+   "fim": null,
+   "obs": "Cronograma mensal Novembro/26, mesma fonte. Consultores Vinícius, Carla. Foco: Safety Huddle, Round Multidisciplinar, Gestão de Pendências, Protocolos Clínicos (MH Onco). Ainda sem agenda semanal detalhada.",
+   "url": "https://drive.google.com/file/d/1mQ8if8Qbo-oPrvhKpl_Jlur4CgSVn7qn/view"
+  },
+  {
+   "projeto": "HBB",
+   "mes": "Novembro",
+   "data": "19/11",
+   "status": "Planejada",
+   "ini": null,
+   "fim": null,
+   "obs": "Cronograma mensal Novembro/26, mesma fonte. Consultores Vinícius, Carla. Foco: Round Multidisciplinar, Protocolos Assistenciais, Tutoria de Plano Terapêutico (sala de aula invertida), Trilha de cuidados paliativos (MH Onco). Ainda sem agenda semanal detalhada.",
+   "url": "https://drive.google.com/file/d/1mQ8if8Qbo-oPrvhKpl_Jlur4CgSVn7qn/view"
+  },
+  {
+   "projeto": "HBB",
+   "mes": "Novembro",
+   "data": "24/11",
+   "status": "Planejada",
+   "ini": null,
+   "fim": null,
+   "obs": "Cronograma mensal Novembro/26, mesma fonte. Consultoras Viviane, Carla. Foco: Round Multidisciplinar, Tele Intensivismo, Transição de Cuidados, Protocolos Clínicos, Cadeia Medicamentosa (UTI). Ainda sem agenda semanal detalhada.",
+   "url": "https://drive.google.com/file/d/1mQ8if8Qbo-oPrvhKpl_Jlur4CgSVn7qn/view"
+  },
+  {
+   "projeto": "HSSM",
+   "mes": "Novembro",
+   "data": "10/11",
+   "status": "Planejada",
+   "ini": null,
+   "fim": null,
+   "obs": "Confirmada via cronograma mensal novo 'Agenda_Mensal Nov.26 HSSM.docx' (pasta '11. NOVEMBRO', createdTime 19/10/2026 01:26, pós-snapshot de 16/10 — pasta de Novembro ainda não existia no snapshot anterior). Período previsto 10/11/2026, consultores Vinícius e Carla, foco: Round Multi, Fluxo de Alta Multi, Análise preditiva de casos de LP, Transição do Cuidado, Protocolos e Comissões. Ainda não há agenda semanal detalhada (nenhuma pasta/arquivo semanal de novembro encontrado na listagem direta) — por isso sem horário (ini/fim), conforme observação final do próprio cronograma mensal ('cronograma detalhado... será encaminhado na semana anterior à realização da agenda presencial'). Sem lançamento ainda na planilha de controle (aba Registros, lida por completo) para esta data.",
+   "url": "https://drive.google.com/file/d/1IeGfs2rlEiVOYVGRIvN5jMgNKm_imClC/view?usp=drivesdk"
+  },
+  {
+   "projeto": "HSSM",
+   "mes": "Novembro",
+   "data": "17/11",
+   "status": "Planejada",
+   "ini": null,
+   "fim": null,
+   "obs": "Confirmada via cronograma mensal novo 'Agenda_Mensal Nov.26 HSSM.docx' (pasta '11. NOVEMBRO', createdTime 19/10/2026 01:26, pós-snapshot de 16/10). Período previsto 17/11/2026, consultor Emerson, foco: Reunião de Andamento e Resultados, Efetividade no Plano Terapêutico, Sumário de Alta, Protocolos Clínicos, Gerenciamento de Longa Permanência. Corroborado indiretamente pela ata 'out. 13, 2026 Operacional HSSM' (decisão de iniciar transição de indicadores com TI a partir de novembro, apresentação de resultados planejada para novembro). Sem agenda semanal detalhada ainda (nenhum arquivo semanal de novembro na listagem direta da pasta) — ini/fim deixados null. Sem lançamento ainda na planilha de controle (aba Registros) para esta data.",
+   "url": "https://drive.google.com/file/d/1IeGfs2rlEiVOYVGRIvN5jMgNKm_imClC/view?usp=drivesdk"
+  },
+  {
+   "projeto": "LRV",
+   "mes": "Outubro",
+   "data": "22/10",
+   "status": "Planejada",
+   "ini": "08:00",
+   "fim": "12:00",
+   "obs": "ACHADO NOVO: agenda semanal detalhada 'Agenda 19/10 a 22/10.docx' (criada 15/10/2026, modificada 16/10/2026 — após snapshot de 16/10), encontrada na listagem direta sem filtro da pasta Outubro. Dia [22/10/2026] Quinta-feira só tem bloco Manhã: Início 08:00 / Fim 12:00 (Acompanhamento operacional — rotinas do médico do NIR, fluxo de regulação, Dra Priscila e Sabedot). Linha nova — mês anterior só tinha Cronograma mensal cobrindo até 21/10. Visita futura (data posterior a hoje, 19/10/2026).",
+   "url": "https://drive.google.com/file/d/1k1Nq_lswxGM61xgIcx_xD6L1j9AJrhWq/view"
+  },
+  {
+   "projeto": "SCBH",
+   "mes": "Novembro",
+   "data": "05/11",
+   "status": "Planejada",
+   "ini": null,
+   "fim": null,
+   "obs": "Fonte: 'TEMPLATE 11 - Reporte Cronograma Novembro.26.docx' (pasta Mensal, ID pasta 1gDL5HnVAfwW0r7OhcScVc8VJrb2joX), criado e emitido em 19/10/2026 (hoje) — documento novo (critério a e b). Visita prevista dia 05/11/2026 com Dra. Sofia Matoso e Enfª Lorena. Cronograma mensal lista apenas a data (sem tabela horária interna); agenda semanal detalhada ainda não emitida — nenhum arquivo de novembro encontrado na pasta Semanal (listagem direta sem filtro, 2 páginas, sem resultados de novembro). ini/fim permanecem null até emissão da agenda semanal detalhada.",
+   "url": "https://drive.google.com/file/d/11MhGPt0Q0zulakoPLlWRXygmUhNdEnTs/view"
+  },
+  {
+   "projeto": "SCBH",
+   "mes": "Novembro",
+   "data": "26/11",
+   "status": "Planejada",
+   "ini": null,
+   "fim": null,
+   "obs": "Fonte: 'TEMPLATE 11 - Reporte Cronograma Novembro.26.docx' (pasta Mensal), criado e emitido em 19/10/2026 (hoje) — documento novo. Visita prevista dia 26/11/2026 com Dra. Sofia Matoso, Enfª Carla Abich e Enfª Viviane. Agenda semanal detalhada ainda não emitida (nenhum arquivo de novembro na pasta Semanal). ini/fim permanecem null até emissão da agenda semanal detalhada.",
+   "url": "https://drive.google.com/file/d/11MhGPt0Q0zulakoPLlWRXygmUhNdEnTs/view"
+  },
+  {
+   "projeto": "SL",
+   "mes": "Outubro",
+   "data": "20/10",
+   "status": "Planejada",
+   "ini": "14:00",
+   "fim": "17:00",
+   "obs": "Nova agenda detalhada emitida (doc '22. Agenda Visita CHSL Out.26.docx', criado 15/10/2026, modificado 16/10/2026) cobrindo 20/10, 21/10 e 22/10/2026 — Enfª Lorena Vieira. Dia 20/10 tem uma única atividade na tabela interna: 14h-17h (Acompanhamento da rotina da equipe EGA / Auditoria e análise dos dados). Visita ainda não ocorreu (hoje 19/10/2026) — não confirmada na planilha de controle.",
+   "url": "https://drive.google.com/file/d/1O9i6myiKSXoyJISqh6MeS-CWtDRpYTkE/view"
   }
  ]
 }
