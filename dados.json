@@ -399,8 +399,8 @@
    "status": "Planejada",
    "ini": null,
    "fim": null,
-   "obs": "Só cronograma mensal — workshop de segurança do paciente.",
-   "url": null
+   "obs": "Só cronograma mensal — workshop de segurança do paciente. Link do documento-fonte ('HCB - Set/26_Cronograma Mensal.docx') adicionado em 20/10/2026 — estava ausente.",
+   "url": "https://drive.google.com/file/d/1DC_wJdvkPuR_l6DWrl2DYXzI2jvWlw1z/view"
   },
   {
    "projeto": "HCB",
@@ -409,8 +409,8 @@
    "status": "Planejada",
    "ini": null,
    "fim": null,
-   "obs": "Só cronograma mensal — workshop de segurança do paciente.",
-   "url": null
+   "obs": "Só cronograma mensal — workshop de segurança do paciente. Link do documento-fonte ('HCB - Set/26_Cronograma Mensal.docx') adicionado em 20/10/2026 — estava ausente.",
+   "url": "https://drive.google.com/file/d/1DC_wJdvkPuR_l6DWrl2DYXzI2jvWlw1z/view"
   },
   {
    "projeto": "HEAPA",
@@ -1169,8 +1169,8 @@
    "status": "Realizada",
    "ini": "09:00",
    "fim": "17:00",
-   "obs": "Agenda semanal detalhada 'Agenda Visita HSR Set.26.docx' emitida/editada em 18/09/2026 (após snapshot de 14/09). Horário real da tabela interna: início 09:00 (Reunião de apresentação de resultados MH/EGA), fim 17:00 (Huddle NIR/EGA/MH). Substitui placeholder sem horário. Corrigido de 'Planejada' para 'Realizada' em 28/09/2026 (checagem de calendário, Passo 7): a visita já ocorreu — data anterior a hoje — sem evidência de cancelamento no documento-fonte.",
-   "url": null
+   "obs": "Agenda semanal detalhada 'Agenda Visita HSR Set.26.docx' emitida/editada em 18/09/2026 (após snapshot de 14/09). Horário real da tabela interna: início 09:00 (Reunião de apresentação de resultados MH/EGA), fim 17:00 (Huddle NIR/EGA/MH). Substitui placeholder sem horário. Corrigido de 'Planejada' para 'Realizada' em 28/09/2026 (checagem de calendário, Passo 7): a visita já ocorreu — data anterior a hoje — sem evidência de cancelamento no documento-fonte. Link do documento-fonte ('18. Agenda Visita HSR Set.26.docx') adicionado em 20/10/2026 — estava ausente.",
+   "url": "https://drive.google.com/file/d/1QJO8nYVvRQsJeOSB2C5IR06nt2cp9zPu/view"
   },
   {
    "projeto": "TEO",
@@ -1179,8 +1179,8 @@
    "status": "Realizada",
    "ini": "08:00",
    "fim": "14:00",
-   "obs": "Mesmo documento (Agenda Visita HSR Set.26.docx, 18/09/2026). Tabela interna: início 08:00 (Tracer fluxo de solicitação de vaga em UTI); último item listado é '14h - Fechamento e ações propostas', sem horário de término explícito (item pontual, não intervalo). Fim=14:00 reflete o último horário citado, sem confirmação de duração — sinalizado para revisão manual se horário de término exato for necessário. Corrigido de 'Planejada' para 'Realizada' em 28/09/2026 (checagem de calendário, Passo 7): a visita já ocorreu — data anterior a hoje — sem evidência de cancelamento no documento-fonte.",
-   "url": null
+   "obs": "Mesmo documento (Agenda Visita HSR Set.26.docx, 18/09/2026). Tabela interna: início 08:00 (Tracer fluxo de solicitação de vaga em UTI); último item listado é '14h - Fechamento e ações propostas', sem horário de término explícito (item pontual, não intervalo). Fim=14:00 reflete o último horário citado, sem confirmação de duração — sinalizado para revisão manual se horário de término exato for necessário. Corrigido de 'Planejada' para 'Realizada' em 28/09/2026 (checagem de calendário, Passo 7): a visita já ocorreu — data anterior a hoje — sem evidência de cancelamento no documento-fonte. Link do documento-fonte ('18. Agenda Visita HSR Set.26.docx') adicionado em 20/10/2026 — estava ausente.",
+   "url": "https://drive.google.com/file/d/1QJO8nYVvRQsJeOSB2C5IR06nt2cp9zPu/view"
   },
   {
    "projeto": "LRV",
@@ -2009,8 +2009,8 @@
    "status": "Realizada",
    "ini": "08:00",
    "fim": "17:00",
-   "obs": "Agenda semanal detalhada 'Agenda_semanal MH_ONCO_24.09.docx' criada em 16/09/2026 (após snapshot de 14/09). Cabeçalho e tabela interna de atividades concordam: 08:00–17:00 (Manhã 08:00–12:00 + Tarde 13:00–17:00), sem divergência desta vez. Corrigido de 'Planejada' para 'Realizada' em 28/09/2026 (checagem de calendário, Passo 7): a visita já ocorreu — data anterior a hoje — sem evidência de cancelamento no documento-fonte.",
-   "url": null
+   "obs": "Agenda semanal detalhada 'Agenda_semanal MH_ONCO_24.09.docx' criada em 16/09/2026 (após snapshot de 14/09). Cabeçalho e tabela interna de atividades concordam: 08:00–17:00 (Manhã 08:00–12:00 + Tarde 13:00–17:00), sem divergência desta vez. Corrigido de 'Planejada' para 'Realizada' em 28/09/2026 (checagem de calendário, Passo 7): a visita já ocorreu — data anterior a hoje — sem evidência de cancelamento no documento-fonte. Link do documento-fonte ('Agenda_semanal MH_ONCO_24.09.docx') adicionado em 20/10/2026 — estava ausente.",
+   "url": "https://drive.google.com/file/d/1kA9v2B1YA2cQDDcqiiU7fCUXBlTnt8NZ/view"
   },
   {
    "projeto": "SL",
@@ -2939,8 +2939,8 @@
    "status": "Realizada",
    "ini": "09:00",
    "fim": "17:00",
-   "obs": "Agenda semanal detalhada 'Agenda semanal AJ 28 A 29-09' editada em 17/09/2026 (após snapshot de 14/09). Tabela interna: Manhã 09:00–12:00 + Tarde 13:00–17:00 → 09:00–17:00. Campo de cabeçalho 'Período da agenda' é um placeholder genérico não preenchido e foi ignorado. Corrigido de 'Planejada' para 'Realizada' em 05/10/2026 (checagem de calendário, Passo 7): a visita já ocorreu — data anterior a hoje — sem evidência de cancelamento no documento-fonte.",
-   "url": null
+   "obs": "Agenda semanal detalhada 'Agenda semanal AJ 28 A 29-09' editada em 17/09/2026 (após snapshot de 14/09). Tabela interna: Manhã 09:00–12:00 + Tarde 13:00–17:00 → 09:00–17:00. Campo de cabeçalho 'Período da agenda' é um placeholder genérico não preenchido e foi ignorado. Corrigido de 'Planejada' para 'Realizada' em 05/10/2026 (checagem de calendário, Passo 7): a visita já ocorreu — data anterior a hoje — sem evidência de cancelamento no documento-fonte. Link do documento-fonte ('Agenda semanal AJ 28 A 29/09.docx') adicionado em 20/10/2026 — estava ausente.",
+   "url": "https://drive.google.com/file/d/1cWEtxKoFY9O2b_0ByfkxJlIadfv3uQjK/view"
   },
   {
    "projeto": "AJ",
@@ -3189,8 +3189,8 @@
    "status": "Realizada",
    "ini": "08:30",
    "fim": "17:00",
-   "obs": "Agenda semanal detalhada '20. Agenda Visita SCBH_23.09.docx' emitida em 17/09/2026 (após snapshot de 14/09). Tabela interna de atividades: manhã 08:30–12:00, tarde 13:00–17:00 → 08:30–17:00. Corrigido de 'Planejada' para 'Realizada' em 28/09/2026 (checagem de calendário, Passo 7): a visita já ocorreu — data anterior a hoje — sem evidência de cancelamento no documento-fonte.",
-   "url": null
+   "obs": "Agenda semanal detalhada '20. Agenda Visita SCBH_23.09.docx' emitida em 17/09/2026 (após snapshot de 14/09). Tabela interna de atividades: manhã 08:30–12:00, tarde 13:00–17:00 → 08:30–17:00. Corrigido de 'Planejada' para 'Realizada' em 28/09/2026 (checagem de calendário, Passo 7): a visita já ocorreu — data anterior a hoje — sem evidência de cancelamento no documento-fonte. Link do documento-fonte ('20. Agenda Visita SCBH_23.09.docx') adicionado em 20/10/2026 — estava ausente.",
+   "url": "https://drive.google.com/file/d/1a4S7k8-oKvynP3UrcVo5qkqZujhXMCQT/view"
   },
   {
    "projeto": "HSSM",
