@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "23/11/2026",
+  "snapshotDate": "26/11/2026",
   "projetos": [
     "HCB",
     "HEAPA",
@@ -13,7 +13,8 @@
     "HSSM",
     "HNSG",
     "FSFA",
-    "HRTN"
+    "HRTN",
+    "HGIP"
   ],
   "pcolor": {
     "HCB": "#2DD4BF",
@@ -28,7 +29,8 @@
     "HSSM": "#F472B6",
     "HNSG": "#38BDF8",
     "FSFA": "#C084FC",
-    "HRTN": "#818CF8"
+    "HRTN": "#818CF8",
+    "HGIP": "#D946EF"
   },
   "pstate": {
     "HCB": "RS",
@@ -43,7 +45,8 @@
     "HSSM": "RS",
     "HNSG": "MG",
     "FSFA": "MG",
-    "HRTN": "MG"
+    "HRTN": "MG",
+    "HGIP": "MG"
   },
   "estados": [
     "RS",
@@ -3316,10 +3319,10 @@
       "projeto": "AJ",
       "mes": "Novembro",
       "data": "25/11",
-      "status": "Planejada",
+      "status": "Realizada",
       "ini": "08:00",
       "fim": "17:00",
-      "obs": "CORRIGIDO em 23/11/2026: ao contrário do registrado em 16/11 ('só cronograma mensal, sem agenda semanal detalhada'), a agenda semanal 'Agenda semanal AJ 25 A 26/11.docx' (criada/modificada 16/11/2026) JÁ continha horários reais — o erro anterior veio de ler o campo-cabeçalho 'Período da agenda' (placeholder de template '[Ex.: 08h às 17h]') em vez da tabela interna de atividades, que confirma 08:00-17:00 (com intervalo 12:00-13:00) em ambos os dias. Status mantido 'Planejada' (datas ainda futuras em relação a 23/11/2026).",
+      "obs": "CORRIGIDO em 23/11/2026: ao contrário do registrado em 16/11 ('só cronograma mensal, sem agenda semanal detalhada'), a agenda semanal 'Agenda semanal AJ 25 A 26/11.docx' (criada/modificada 16/11/2026) JÁ continha horários reais — o erro anterior veio de ler o campo-cabeçalho 'Período da agenda' (placeholder de template '[Ex.: 08h às 17h]') em vez da tabela interna de atividades, que confirma 08:00-17:00 (com intervalo 12:00-13:00) em ambos os dias. Status mantido 'Planejada' (datas ainda futuras em relação a 23/11/2026). Corrigido de 'Planejada' para 'Realizada' em 26/11/2026 (checagem de calendário, Passo 7): data já passada, sem evidência de cancelamento.",
       "url": "https://drive.google.com/file/d/1nlZwchodM2D2xKSS71y2WCNDimR2ip3q/view"
     },
     {
@@ -4146,20 +4149,20 @@
       "projeto": "HNSG",
       "mes": "Novembro",
       "data": "24/11",
-      "status": "Planejada",
+      "status": "Realizada",
       "ini": "08:00",
       "fim": "17:00",
-      "obs": "ATUALIZADO em 16/11/2026: ao reabrir o documento 'Agenda semanal 24 e 25/11 HNSG.docx' (criado 03/11, modificado 09/11/2026), constatou-se que, ao contrário do registrado anteriormente, seu conteúdo interno NÃO é cópia duplicada da agenda de 04/11 — a tabela de atividades é própria e específica para 24/11 (validação de fluxo de internação, protocolo de deterioração clínica/NEWS-PEWS, passagem de plantão, apresentação de plano de ação, reunião TI/SBAR, acompanhamento EH), das 08:00 às 17:00. Consultores no cabeçalho: Camila Maia e Emerson Hoffmann; Cronograma Mensal lista apenas 'Emerson' para este período — mesma divergência de nomenclatura já observada em 04/11, ainda não resolvida (não tratado como Pendente, mesmo critério já aplicado a 04/11).",
+      "obs": "ATUALIZADO em 16/11/2026: ao reabrir o documento 'Agenda semanal 24 e 25/11 HNSG.docx' (criado 03/11, modificado 09/11/2026), constatou-se que, ao contrário do registrado anteriormente, seu conteúdo interno NÃO é cópia duplicada da agenda de 04/11 — a tabela de atividades é própria e específica para 24/11 (validação de fluxo de internação, protocolo de deterioração clínica/NEWS-PEWS, passagem de plantão, apresentação de plano de ação, reunião TI/SBAR, acompanhamento EH), das 08:00 às 17:00. Consultores no cabeçalho: Camila Maia e Emerson Hoffmann; Cronograma Mensal lista apenas 'Emerson' para este período — mesma divergência de nomenclatura já observada em 04/11, ainda não resolvida (não tratado como Pendente, mesmo critério já aplicado a 04/11). Corrigido de 'Planejada' para 'Realizada' em 26/11/2026 (checagem de calendário, Passo 7): data já passada, sem evidência de cancelamento.",
       "url": "https://drive.google.com/file/d/1Vm6ngkGQV5Y6-V64fq_xD-_zfZHFgnEM/view"
     },
     {
       "projeto": "HNSG",
       "mes": "Novembro",
       "data": "25/11",
-      "status": "Planejada",
+      "status": "Realizada",
       "ini": "08:00",
       "fim": "16:00",
-      "obs": "ATUALIZADO em 16/11/2026: mesmo documento de 24/11 (emitido 09/11/2026), com tabela de atividades própria e específica para 25/11 (rotina de pré-alta, mapeamento de round multidisciplinar, mapeamento de custos, parametrização de sistema, acompanhamento NIR/EGA), das 08:00 às 16:00. Mesma divergência de nomenclatura de consultores observada em 24/11, ainda não resolvida.",
+      "obs": "ATUALIZADO em 16/11/2026: mesmo documento de 24/11 (emitido 09/11/2026), com tabela de atividades própria e específica para 25/11 (rotina de pré-alta, mapeamento de round multidisciplinar, mapeamento de custos, parametrização de sistema, acompanhamento NIR/EGA), das 08:00 às 16:00. Mesma divergência de nomenclatura de consultores observada em 24/11, ainda não resolvida. Corrigido de 'Planejada' para 'Realizada' em 26/11/2026 (checagem de calendário, Passo 7): data já passada, sem evidência de cancelamento.",
       "url": "https://drive.google.com/file/d/1Vm6ngkGQV5Y6-V64fq_xD-_zfZHFgnEM/view"
     },
     {
@@ -4496,10 +4499,10 @@
       "projeto": "HRTN",
       "mes": "Novembro",
       "data": "24/11",
-      "status": "Planejada",
+      "status": "Realizada",
       "ini": "09:00",
       "fim": "17:00",
-      "obs": "CORRIGIDO em 23/11/2026: horário de início real pela tabela interna é 09:00 (blocos 09:00-11:00, 11:00-12:00, 13:00-14:30, 14:30-15:00, 15:00-16:00, 16:00-17:00), não 08:30 como registrado em 16/11 — aquele '08:30' vinha do campo genérico do cabeçalho ('Período da agenda: 08h às 17h'), não da tabela, erro agora corrigido conforme a regra do projeto. Documento foi modificado em 18/11/2026 (após o corte de 16/11), mas o conteúdo lido não mostra cancelamento/reagendamento — mantém os mesmos 6 blocos já conhecidos. Cabeçalho cita Camila Maia e Walter Perez; NÃO confirma presença de 'André' — no bloco de fechamento aparece apenas 'Arthur' (Dr. Arthur, liderança local do hospital), mesmo padrão de risco já identificado antes. Nota de qualidade: rodapé de assinatura do documento está datado erroneamente '2025' em vez de '2026'.",
+      "obs": "CORRIGIDO em 23/11/2026: horário de início real pela tabela interna é 09:00 (blocos 09:00-11:00, 11:00-12:00, 13:00-14:30, 14:30-15:00, 15:00-16:00, 16:00-17:00), não 08:30 como registrado em 16/11 — aquele '08:30' vinha do campo genérico do cabeçalho ('Período da agenda: 08h às 17h'), não da tabela, erro agora corrigido conforme a regra do projeto. Documento foi modificado em 18/11/2026 (após o corte de 16/11), mas o conteúdo lido não mostra cancelamento/reagendamento — mantém os mesmos 6 blocos já conhecidos. Cabeçalho cita Camila Maia e Walter Perez; NÃO confirma presença de 'André' — no bloco de fechamento aparece apenas 'Arthur' (Dr. Arthur, liderança local do hospital), mesmo padrão de risco já identificado antes. Nota de qualidade: rodapé de assinatura do documento está datado erroneamente '2025' em vez de '2026'. Corrigido de 'Planejada' para 'Realizada' em 26/11/2026 (checagem de calendário, Passo 7): data já passada, sem evidência de cancelamento.",
       "url": "https://drive.google.com/file/d/1Oz3xEG41b_upnJKs7Km_Xg4ljDLDrcMC/view"
     },
     {
@@ -4711,6 +4714,136 @@
       "fim": null,
       "obs": "Consultores citados no cronograma mensal: 'Camila e Andre' (sem acento) — mesmo foco macro. RISCO: mesmo padrão de 24/11 — 'André'/'Andre' citado em nível macro pode não se confirmar na agenda semanal real (ainda não emitida); reverificar quando a agenda detalhada for publicada (~1 semana antes).",
       "url": "https://drive.google.com/file/d/1QiqLQc2kPRSafZrKO7xlCPBUvl3Jv2XT/view"
+    },
+    {
+      "projeto": "HGIP",
+      "mes": "Novembro",
+      "data": "10/11",
+      "status": "Realizada",
+      "ini": "08:00",
+      "fim": "19:00",
+      "obs": "Projeto HGIP (IPSEMG - Hospital Governador Israel Pinheiro/MG) incorporado ao painel em 26/11/2026 — histórico retroativo desde o início do projeto mapeado manualmente nesta data. Primeira visita presencial (Kick-off): abertura do projeto, apresentação de escopo/Gantt, reconhecimento da instituição. Fase: Diagnóstico (MH-CO). Consultor(es): Ricardo Braga, Maraísa Rocha, Agner, Bruna. Horário real pela tabela interna: 08:00 (apresentação da equipe) a 19:00 (fechamento e próximos passos) — cabeçalho ('08h às 19h') convergente neste caso.",
+      "url": "https://drive.google.com/file/d/1toiK_dh6tS-bxcHSCqzew_nqte4BsRr_/view"
+    },
+    {
+      "projeto": "HGIP",
+      "mes": "Novembro",
+      "data": "17/11",
+      "status": "Realizada",
+      "ini": "07:00",
+      "fim": "17:00",
+      "obs": "Janela 17-19/11 (18/11 sem visita). Consultor(es): Ricardo Braga, Maraísa, Agner, Bruna e Viviane. Horário real pela tabela interna: 07:00 (entrevistas com gerentes) a 17:00 (registro e próximos passos). Emissão 13/11/2026.",
+      "url": "https://drive.google.com/file/d/1dtS1bmobs_NefiikRpurQLZfWYYWvh7R/view"
+    },
+    {
+      "projeto": "HGIP",
+      "mes": "Novembro",
+      "data": "19/11",
+      "status": "Realizada",
+      "ini": "07:00",
+      "fim": "12:00",
+      "obs": "Ver observação de 17/11 — mesmo documento (janela 17-19/11). Segundo dia: tabela interna 07:00 (entrevistas com CTI/dados/DRG) a 12:00 (registro e próximos passos).",
+      "url": "https://drive.google.com/file/d/1dtS1bmobs_NefiikRpurQLZfWYYWvh7R/view"
+    },
+    {
+      "projeto": "HGIP",
+      "mes": "Novembro",
+      "data": "24/11",
+      "status": "Realizada",
+      "ini": "13:00",
+      "fim": "18:00",
+      "obs": "Janela 24-26/11. Dia 24/11 (terça): só turno da tarde, Ricardo Braga e Maraísa — tabela interna 13:00 (entrevista com Coordenador da CLM) a 18:00 (trabalho interno/registro).",
+      "url": "https://drive.google.com/file/d/12eRjR9j1tH54_JrUrg47qTBmmevqI1Wb/view"
+    },
+    {
+      "projeto": "HGIP",
+      "mes": "Novembro",
+      "data": "25/11",
+      "status": "Realizada",
+      "ini": "08:00",
+      "fim": "18:00",
+      "obs": "Mesma janela 24-26/11, mesmo documento. Dia 25/11 (quarta): manhã+tarde completas, Vinícius Sabedot e Viviane Boneli — tabela interna 08:00 (organização/tour) a 18:00 (trabalho interno).",
+      "url": "https://drive.google.com/file/d/12eRjR9j1tH54_JrUrg47qTBmmevqI1Wb/view"
+    },
+    {
+      "projeto": "HGIP",
+      "mes": "Novembro",
+      "data": "26/11",
+      "status": "Planejada",
+      "ini": "07:00",
+      "fim": "12:00",
+      "obs": "Mesma janela 24-26/11, mesmo documento. Dia 26/11 (quinta, data de hoje): só turno da manhã, Ricardo Braga e Maraísa — tabela interna 07:00 (entrevista Pronto Atendimento) a 12:00 (registro e próximos passos). Status mantido 'Planejada': checagem de calendário (Passo 7) só promove para 'Realizada' datas já passadas, não a data de hoje.",
+      "url": "https://drive.google.com/file/d/12eRjR9j1tH54_JrUrg47qTBmmevqI1Wb/view"
+    },
+    {
+      "projeto": "HGIP",
+      "mes": "Dezembro",
+      "data": "01/12",
+      "status": "Planejada",
+      "ini": null,
+      "fim": null,
+      "obs": "Só Cronograma Mensal de Dezembro/26 (emitido 19/11/2026) — agenda semanal detalhada ainda não publicada (padrão do projeto: enviada na semana anterior à visita). Consultores: Ricardo Braga (5h), Maraísa (5h), Agner (5h). Foco: entrevistas diagnósticas pendentes com lideranças e tracer de prontuários.",
+      "url": "https://drive.google.com/file/d/18xn9gfw2Rfr1vmBcdxB28dhOmPxcivgI/view"
+    },
+    {
+      "projeto": "HGIP",
+      "mes": "Dezembro",
+      "data": "03/12",
+      "status": "Planejada",
+      "ini": null,
+      "fim": null,
+      "obs": "Mesmo Cronograma Mensal de Dezembro. Consultores: Ricardo Braga, Maraísa, Agner. Foco: continuidade das entrevistas e da análise de prontuários; levantamento de dados para linha de base dos indicadores.",
+      "url": "https://drive.google.com/file/d/18xn9gfw2Rfr1vmBcdxB28dhOmPxcivgI/view"
+    },
+    {
+      "projeto": "HGIP",
+      "mes": "Dezembro",
+      "data": "10/12",
+      "status": "Planejada",
+      "ini": null,
+      "fim": null,
+      "obs": "Mesmo Cronograma Mensal de Dezembro. Consultores: Ricardo Braga, Maraísa, Bruna (10h). Foco: mapeamento dos fluxos assistenciais (internação, gestão de leitos e alta) e validação dos achados com as lideranças.",
+      "url": "https://drive.google.com/file/d/18xn9gfw2Rfr1vmBcdxB28dhOmPxcivgI/view"
+    },
+    {
+      "projeto": "HGIP",
+      "mes": "Dezembro",
+      "data": "15/12",
+      "status": "Planejada",
+      "ini": null,
+      "fim": null,
+      "obs": "Mesmo Cronograma Mensal de Dezembro. Consultores: Pedro Gibson (5h, manhã), André Wajner (5h), Maraísa (5h), Agner (5h) — ACHADO: 'Pedro Gibson' e 'André Wajner' são nomes novos, não vistos em visitas anteriores do projeto; recomenda-se confirmar quando a agenda semanal detalhada for publicada. Foco: consolidação do diagnóstico, validação dos indicadores e apresentação preliminar dos achados à liderança local.",
+      "url": "https://drive.google.com/file/d/18xn9gfw2Rfr1vmBcdxB28dhOmPxcivgI/view"
+    },
+    {
+      "projeto": "HGIP",
+      "mes": "Dezembro",
+      "data": "17/12",
+      "status": "Planejada",
+      "ini": null,
+      "fim": null,
+      "obs": "Mesmo Cronograma Mensal de Dezembro. Consultores: Ricardo Braga, Maraísa, Agner. Foco: elaboração do relatório de diagnóstico situacional e definição da linha de base dos indicadores.",
+      "url": "https://drive.google.com/file/d/18xn9gfw2Rfr1vmBcdxB28dhOmPxcivgI/view"
+    },
+    {
+      "projeto": "HGIP",
+      "mes": "Dezembro",
+      "data": "22/12",
+      "status": "Planejada",
+      "ini": null,
+      "fim": null,
+      "obs": "Mesmo Cronograma Mensal de Dezembro. Consultores: Pedro Gibson (5h, manhã), Maraísa (10h), Bruna (10h). Foco: apresentação do relatório de diagnóstico e do plano de ação; priorização das melhorias com a alta direção.",
+      "url": "https://drive.google.com/file/d/18xn9gfw2Rfr1vmBcdxB28dhOmPxcivgI/view"
+    },
+    {
+      "projeto": "HGIP",
+      "mes": "Dezembro",
+      "data": "29/12",
+      "status": "Planejada",
+      "ini": null,
+      "fim": null,
+      "obs": "Mesmo Cronograma Mensal de Dezembro. Consultores: Ricardo Braga, Maraísa. Foco: fechamento do mês, registro das entregas e planejamento das atividades de janeiro/2027.",
+      "url": "https://drive.google.com/file/d/18xn9gfw2Rfr1vmBcdxB28dhOmPxcivgI/view"
     }
   ]
 }
