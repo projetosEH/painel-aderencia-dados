@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "30/11/2026",
+  "snapshotDate": "01/12/2026",
   "projetos": [
     "HCB",
     "HEAPA",
@@ -1250,20 +1250,20 @@
       "mes": "Dezembro",
       "data": "01/12",
       "status": "Planejada",
-      "ini": null,
-      "fim": null,
-      "obs": "Fonte atualizada: 'TEMPLATE 12 - Reporte Cronograma Dez.26.docx' (emitido 27/11/26), que substitui o TEMPLATE 11 (20/10/26) para dezembro. Equipe mudou: antes Lorena Vieira + Dr. Walter Lozada; agora Lorena Vieira + Dra. Marinella Ananias (Walter Lozada não consta mais nesta visita) — vale confirmar com o time se é intencional. Sem agenda semanal detalhada publicada; sem horário definido.",
-      "url": "https://drive.google.com/file/d/1XJtM_5LlEkqx0BAGzsuU-T8assBGI9Jl/view"
+      "ini": "08:30",
+      "fim": "16:00",
+      "obs": "ATUALIZADO em 01/12/2026: agenda semanal detalhada encontrada ('22. Agenda Visita HSR Dez.26.docx', criada 23/11/26, modificada 27/11/26) — substitui o TEMPLATE 12 (só cronograma, sem horário) como fonte. Tabela interna de terça-feira 01/12/26: primeira atividade 08:30 (Alinhamento), última 16h (Reunião fluxo retorno ambulatório); cabeçalho genérico '8:30h às 17:00h' ignorado conforme regra. Equipe confirmada: Lorena Vieira e Dra. Marinella Ananias. Existe um segundo arquivo idêntico ('23. Agenda Visita HSR Dez.26.docx', criado minutos depois, mesmo conteúdo) tratado como cópia duplicada, não fonte independente. Mantido 'Planejada' pois 01/12/2026 é a data de hoje (Passo 7 só promove datas já passadas). Verificação solicitada pelo usuário sobre suposta agenda em 30/11/2026: NÃO localizada nenhuma menção a 30/11/2026 em nenhum documento da pasta TEO/2026 (33+ arquivos, incluindo os 2 arquivos de dezembro que o usuário moveu de volta para dentro da pasta '2026' — eram os docs 22 e 23 acima) nem nos cronogramas mensais de Nov/Dez; TEMPLATE 11 (anúncio de Nov/Dez) e a agenda semanal de 18-19/11 também não citam 30/11. Conclusão: não há evidência de visita agendada para TEO em 30/11/2026.",
+      "url": "https://drive.google.com/file/d/1sdV0YuNxl0_O76uAYj8mJKYE6TVNNiRB/view"
     },
     {
       "projeto": "TEO",
       "mes": "Dezembro",
       "data": "02/12",
       "status": "Planejada",
-      "ini": null,
-      "fim": null,
-      "obs": "Ver observação de 01/12 — mesmo documento ('TEMPLATE 12 - Reporte Cronograma Dez.26.docx', emitido 27/11/26). Equipe: Lorena Vieira + Dra. Marinella Ananias (mudança em relação à versão anterior, que trazia Walter Lozada). Sem agenda semanal detalhada publicada.",
-      "url": "https://drive.google.com/file/d/1XJtM_5LlEkqx0BAGzsuU-T8assBGI9Jl/view"
+      "ini": "08:30",
+      "fim": "13:00",
+      "obs": "Ver observação de 01/12 — mesmo documento ('22. Agenda Visita HSR Dez.26.docx'). Tabela interna de quarta-feira 02/12/26: primeira atividade 08:30 (Reunião Comanejo), última 13h (Fechamento e ações propostas); cabeçalho genérico ignorado. Equipe: Lorena Vieira e Dra. Marinella Ananias. Mantido 'Planejada' (data futura, amanhã).",
+      "url": "https://drive.google.com/file/d/1sdV0YuNxl0_O76uAYj8mJKYE6TVNNiRB/view"
     },
     {
       "projeto": "LRV",
@@ -1899,10 +1899,10 @@
       "projeto": "LRV",
       "mes": "Novembro",
       "data": "30/11",
-      "status": "Planejada",
+      "status": "Realizada",
       "ini": "11:00",
       "fim": "17:00",
-      "obs": "ATUALIZADO em 30/11/2026 (data da própria visita): o documento da janela 'Camila' ('Agenda 30/11 a 03/12.docx'), antes sinalizado como duplicata inválida da agenda de 17-19/11, foi corrigido/republicado em 27/11/2026 por 'maiaconsultoria91' (Camila Maia). Tabela interna do Dia 30/11/2026 traz atividades reais e específicas (Plano de internação NIR, reunião de apresentação dos projetos NIR/MH, avaliação de pacientes de comanejo, Safety Huddle, análise de reinternações): horário real 11:00-17:00, substituindo o placeholder anterior sem horário. Status mantido 'Planejada' pois 30/11/2026 é a data de hoje (Passo 7 só promove datas já passadas). Ressalva de qualidade: cabeçalho genérico do documento diz '[31/11 a 02/12]' (data inexistente) e assinatura traz ano errado '2025' — ambos ignorados; tabela interna com datas explícitas prevalece.",
+      "obs": "ATUALIZADO em 30/11/2026 (data da própria visita): o documento da janela 'Camila' ('Agenda 30/11 a 03/12.docx'), antes sinalizado como duplicata inválida da agenda de 17-19/11, foi corrigido/republicado em 27/11/2026 por 'maiaconsultoria91' (Camila Maia). Tabela interna do Dia 30/11/2026 traz atividades reais e específicas (Plano de internação NIR, reunião de apresentação dos projetos NIR/MH, avaliação de pacientes de comanejo, Safety Huddle, análise de reinternações): horário real 11:00-17:00, substituindo o placeholder anterior sem horário. Corrigido de 'Planejada' para 'Realizada' em 01/12/2026 (checagem de calendário, Passo 7): 30/11/2026 já é data passada. Ressalva de qualidade: cabeçalho genérico do documento diz '[31/11 a 02/12]' (data inexistente) e assinatura traz ano errado '2025' — ambos ignorados; tabela interna com datas explícitas prevalece.",
       "url": "https://drive.google.com/file/d/1w4MApJ8zJClbT1ls3ILMV3pOzSGp_MMK/view"
     },
     {
@@ -2222,7 +2222,7 @@
       "status": "Pendente",
       "ini": null,
       "fim": null,
-      "obs": "UTI, Viviane Boneli/Renata Endres esperados. RECONFERIDO em 30/11/2026 (Passo 3b): nenhuma agenda semanal foi emitida (listagem direta e sem filtro da pasta de novembro confirma só 3 arquivos, nenhum para 24/11) e a aba Registros da planilha de controle não tem nenhuma linha com data 24/11/2026 (sequência salta de 19/11 para 23/11, depois 26/11). Sem nota de cancelamento. Situação inalterada desde 23/11 — já são 6 dias de atraso sem execução, cancelamento ou justificativa registrada; recomenda-se escalar para a equipe do projeto.",
+      "obs": "UTI, Viviane Boneli/Renata Endres esperados. RECONFERIDO em 30/11/2026 (Passo 3b): nenhuma agenda semanal foi emitida (listagem direta e sem filtro da pasta de novembro confirma só 3 arquivos, nenhum para 24/11) e a aba Registros da planilha de controle não tem nenhuma linha com data 24/11/2026 (sequência salta de 19/11 para 23/11, depois 26/11). Sem nota de cancelamento. Situação inalterada desde 23/11 — já são 7 dias de atraso sem execução, cancelamento ou justificativa registrada; recomenda-se escalar para a equipe do projeto.",
       "url": "https://drive.google.com/file/d/1mQ8if8Qbo-oPrvhKpl_Jlur4CgSVn7qn/view"
     },
     {
