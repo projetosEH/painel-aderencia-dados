@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "14/12/2026",
+  "snapshotDate": "15/12/2026",
   "projetos": [
     "HCB",
     "HEAPA",
@@ -2210,10 +2210,10 @@
       "mes": "Novembro",
       "data": "18/11",
       "status": "Realizada",
-      "ini": null,
-      "fim": null,
-      "obs": "CORREÇÃO (02/11/2026): data mudou de 19/11 (registrado em 26/10) para 18/11, conforme revisão do cronograma mensal publicada em 27/10/2026 e confirmada na planilha de Registros. MH Onco. Consultores Vinícius/Renata (corrigido de 'Carla'). Foco: Round Multidisciplinar, Protocolos Assistenciais, Tutoria de Plano Terapêutico, Trilha de Cuidados Paliativos. Ainda sem agenda semanal detalhada. Corrigido de 'Planejada' para 'Realizada' em 23/11/2026 (checagem de calendário, Passo 7): confirmado por 4 lançamentos 'Concluído' em 18/11 na planilha de Registros (visita enfermeiro, visita médico com apresentação de resultados de outubro, tutoria presencial, reunião diretiva). Horário real pela tabela interna (08:00-16:00) mantido — o cabeçalho do documento diverge ('17h'), ignorado conforme regra.",
-      "url": "https://drive.google.com/file/d/1mQ8if8Qbo-oPrvhKpl_Jlur4CgSVn7qn/view"
+      "ini": "08:00",
+      "fim": "16:00",
+      "obs": "CORREÇÃO (02/11/2026): data mudou de 19/11 (registrado em 26/10) para 18/11, conforme revisão do cronograma mensal publicada em 27/10/2026 e confirmada na planilha de Registros. MH Onco. Consultores Vinícius/Renata (corrigido de 'Carla'). Foco: Round Multidisciplinar, Protocolos Assistenciais, Tutoria de Plano Terapêutico, Trilha de Cuidados Paliativos. Corrigido de 'Planejada' para 'Realizada' em 23/11/2026 (checagem de calendário, Passo 7): confirmado por 4 lançamentos 'Concluído' em 18/11 na planilha de Registros (visita enfermeiro, visita médico com apresentação de resultados de outubro, tutoria presencial, reunião diretiva). CORREÇÃO (15/12/2026): agenda semanal detalhada localizada ('Agenda_semanal MH_ONCO 18.11.docx', emitida 13/11/2026) — ini/fim preenchidos com horário real pela tabela interna (08:00-16:00); cabeçalho do documento diverge ('17h'), ignorado conforme regra de priorizar a tabela interna. URL da linha atualizada para apontar à agenda semanal (antes apontava apenas para a agenda mensal, que não tem detalhamento de horário).",
+      "url": "https://drive.google.com/file/d/1yBJYt-zWnHmJTiTqJVvM2BIdXAFLnEZh/view"
     },
     {
       "projeto": "HBB",
