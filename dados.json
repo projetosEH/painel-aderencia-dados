@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "15/12/2026",
+  "snapshotDate": "17/12/2026",
   "projetos": [
     "HCB",
     "HEAPA",
@@ -1888,12 +1888,52 @@
     {
       "projeto": "LRV",
       "mes": "Novembro",
-      "data": "17/11",
+      "data": "10/11",
       "status": "Realizada",
       "ini": "08:00",
       "fim": "17:00",
-      "obs": "Agenda semanal detalhada publicada em 09/11/2026 ('Agenda 17/11 a 19/11.docx') — antes inexistente. Janela 17-19/11: 17/11 15:00-17:00; 18/11 08:00-12:00 e 13:00-17:00; 19/11 08:00-12:00 (horário agregado da linha 17/11: 08:00-17:00, considerando toda a janela semanal registrada sob esta data). Cabeçalho do documento cita consultores 'Camila Maia e Samuel Nolasco', mas o Cronograma Mensal de Novembro atribui esse período só a Camila — possível resíduo de template; Samuel está em processo de transição/saída formal do projeto (reunião de transição marcada para 16/11/2026, documento 'Transição de Projeto – LRV.docx' criado 09/11/2026), não usar o cabeçalho como confirmação de presença dele nesta visita. Corrigido de 'Planejada' para 'Realizada' em 23/11/2026 (checagem de calendário, Passo 7): data já passada (janela 17-19/11), sem evidência de cancelamento. Planilha de Registros continua defasada (não atualizada desde 11/11/2026), mas há evidência indireta de execução: artefatos produzidos durante a semana ('Fluxo Avaliação Admissões Hospitalistas TUTORIA -18/11.pptx', criado/modificado 16-18/11, compatível com a atividade 'Tutoria MH' agendada; 'Perfilização pacientes Hospital São Lucas.docx' modificado 17-18/11). RESOLVIDA a ambiguidade 'Alexandra': ata da reunião de transição de 16/11/2026 (criada 17/11) confirma que o novo responsável EH no lugar de Samuel é Walter Lozada — 'Alexandra' é e sempre foi apenas a Gerente Médica do lado do cliente (Hospital São Lucas), nunca do lado EH. Nota: documentos de agenda chamam o consultor de 'Samuel Nolasco', mas a ata oficial de transição e o convite de calendário usam 'Samuel Berni' — aparente inconsistência de sobrenome entre documentos, mesma pessoa, a confirmar com a equipe.",
-      "url": "https://drive.google.com/file/d/1__JB2xqMUoS_sydbMATJm_-yLjWQe-4V/view?usp=drivesdk"
+      "obs": "ADICIONADO em 17/12/2026: linha faltante — a agenda semanal 'Agenda 09/11 a 11/11.docx' (emitida 05/11/2026) cobre 3 dias (09, 10 e 11/11), mas só o dia 09/11 tinha sido lançado no dados.json; 10/11 e 11/11 nunca foram incorporados. Tabela interna de 10/11: alinhamento sobre perfilização/admissão MH (08:00-10:00), huddle institucional (10:00-10:30), acompanhamento do round multi (10:30-12:00), safety huddle (14:00-14:30), round multi (15:30-16:00), protocolo de internação/capacitação da recepção (16:00-17:00). Consultores Camila Maia e Samuel Nolasco. Corrigido como 'Realizada' (data já passada, sem evidência de cancelamento no documento) na mesma checagem que incluiu esta linha.",
+      "url": "https://drive.google.com/file/d/16J2KIPBGWGgbRyuzkd8hbSLqoBAxNjtA/view"
+    },
+    {
+      "projeto": "LRV",
+      "mes": "Novembro",
+      "data": "11/11",
+      "status": "Realizada",
+      "ini": "08:00",
+      "fim": "12:00",
+      "obs": "ADICIONADO em 17/12/2026: linha faltante — mesmo documento de 09/11 e 10/11 ('Agenda 09/11 a 11/11.docx', emitida 05/11/2026), dia 11/11 nunca incorporado ao dados.json. Tabela interna: apresentação de andamento/resultados de setembro e outubro (08:00-09:00), tutoria NIR (09:00-10:00), tutoria MH/perfilização e comanejo (11:00-12:00). Consultores Camila Maia e Samuel Nolasco. Corrigido como 'Realizada' (data já passada, sem evidência de cancelamento no documento) na mesma checagem que incluiu esta linha.",
+      "url": "https://drive.google.com/file/d/16J2KIPBGWGgbRyuzkd8hbSLqoBAxNjtA/view"
+    },
+    {
+      "projeto": "LRV",
+      "mes": "Novembro",
+      "data": "17/11",
+      "status": "Realizada",
+      "ini": "15:00",
+      "fim": "17:00",
+      "obs": "CORRIGIDO em 17/12/2026: linha separada (antes agregava toda a janela 17-19/11 numa única linha '17/11', decisão de uma execução anterior que ocultava o detalhe por dia — abandonada). Agenda semanal 'Agenda 17/11 a 19/11.docx' (emitida 09/11/2026). Horário real do dia 17/11 pela tabela interna: 15:00-17:00 (Acompanhamento operacional/round multi e Huddle institucional) — o '08:00' usado antes vinha do campo genérico do cabeçalho ('Período da agenda: 08h às 17h'), não da tabela; corrigido. Cabeçalho do documento cita consultores 'Camila Maia e Samuel Nolasco', mas o Cronograma Mensal de Novembro atribui esse período só a Camila — possível resíduo de template; Samuel está em processo de transição/saída formal do projeto (reunião de transição marcada para 16/11/2026, documento 'Transição de Projeto – LRV.docx' criado 09/11/2026), não usar o cabeçalho como confirmação de presença dele nesta visita. Corrigido de 'Planejada' para 'Realizada' em 23/11/2026 (checagem de calendário, Passo 7): data já passada, sem evidência de cancelamento. RESOLVIDA a ambiguidade 'Alexandra': ata da reunião de transição de 16/11/2026 (criada 17/11) confirma que o novo responsável EH no lugar de Samuel é Walter Lozada — 'Alexandra' é e sempre foi apenas a Gerente Médica do lado do cliente (Hospital São Lucas), nunca do lado EH. Nota: documentos de agenda chamam o consultor de 'Samuel Nolasco', mas a ata oficial de transição e o convite de calendário usam 'Samuel Berni' — aparente inconsistência de sobrenome entre documentos, mesma pessoa, a confirmar com a equipe.",
+      "url": "https://drive.google.com/file/d/1__JB2xqMUoS_sydbMATJm_-yLjWQe-4V/view"
+    },
+    {
+      "projeto": "LRV",
+      "mes": "Novembro",
+      "data": "18/11",
+      "status": "Realizada",
+      "ini": "08:00",
+      "fim": "17:00",
+      "obs": "ADICIONADO em 17/12/2026: linha faltante — mesma agenda semanal 'Agenda 17/11 a 19/11.docx' (ver linha 17/11), dia nunca lançado separadamente. Tabela interna: inclusão da escala NEWS/deterioração clínica no sistema (08:00-09:00), tutoria NIR (09:00-10:00), huddle institucional (10:00-10:30), tutoria MH (11:00-12:00), ajuste da planilha de priorização conforme CFM (13:00-14:00), safety huddle (14:00-15:00), capacitação da Enf. Luciele substituindo Gislaine (15:00-17:00). Cabeçalho do documento cita consultores 'Camila Maia e Samuel Nolasco', mas o Cronograma Mensal de Novembro atribui esse período só a Camila — possível resíduo de template; Samuel está em processo de transição/saída formal do projeto (reunião de transição marcada para 16/11/2026, documento 'Transição de Projeto – LRV.docx' criado 09/11/2026), não usar o cabeçalho como confirmação de presença dele nesta visita. Corrigido de 'Planejada' para 'Realizada' em 23/11/2026 (checagem de calendário, Passo 7): data já passada, sem evidência de cancelamento. RESOLVIDA a ambiguidade 'Alexandra': ata da reunião de transição de 16/11/2026 (criada 17/11) confirma que o novo responsável EH no lugar de Samuel é Walter Lozada — 'Alexandra' é e sempre foi apenas a Gerente Médica do lado do cliente (Hospital São Lucas), nunca do lado EH. Nota: documentos de agenda chamam o consultor de 'Samuel Nolasco', mas a ata oficial de transição e o convite de calendário usam 'Samuel Berni' — aparente inconsistência de sobrenome entre documentos, mesma pessoa, a confirmar com a equipe.",
+      "url": "https://drive.google.com/file/d/1__JB2xqMUoS_sydbMATJm_-yLjWQe-4V/view"
+    },
+    {
+      "projeto": "LRV",
+      "mes": "Novembro",
+      "data": "19/11",
+      "status": "Realizada",
+      "ini": "08:00",
+      "fim": "12:00",
+      "obs": "ADICIONADO em 17/12/2026: linha faltante — mesma agenda semanal 'Agenda 17/11 a 19/11.docx' (ver linha 17/11), dia final da janela, nunca lançado separadamente. Tabela interna: auditoria de dados da plataforma (08:00-09:00), análise das reinternações (09:00-11:00), round multi (11:00-12:00). Cabeçalho do documento cita consultores 'Camila Maia e Samuel Nolasco', mas o Cronograma Mensal de Novembro atribui esse período só a Camila — possível resíduo de template; Samuel está em processo de transição/saída formal do projeto (reunião de transição marcada para 16/11/2026, documento 'Transição de Projeto – LRV.docx' criado 09/11/2026), não usar o cabeçalho como confirmação de presença dele nesta visita. Corrigido de 'Planejada' para 'Realizada' em 23/11/2026 (checagem de calendário, Passo 7): data já passada, sem evidência de cancelamento. RESOLVIDA a ambiguidade 'Alexandra': ata da reunião de transição de 16/11/2026 (criada 17/11) confirma que o novo responsável EH no lugar de Samuel é Walter Lozada — 'Alexandra' é e sempre foi apenas a Gerente Médica do lado do cliente (Hospital São Lucas), nunca do lado EH. Nota: documentos de agenda chamam o consultor de 'Samuel Nolasco', mas a ata oficial de transição e o convite de calendário usam 'Samuel Berni' — aparente inconsistência de sobrenome entre documentos, mesma pessoa, a confirmar com a equipe.",
+      "url": "https://drive.google.com/file/d/1__JB2xqMUoS_sydbMATJm_-yLjWQe-4V/view"
     },
     {
       "projeto": "LRV",
@@ -4153,7 +4193,7 @@
       "ini": "08:00",
       "fim": "17:00",
       "obs": "ATUALIZADO em 16/11/2026: ao reabrir o documento 'Agenda semanal 24 e 25/11 HNSG.docx' (criado 03/11, modificado 09/11/2026), constatou-se que, ao contrário do registrado anteriormente, seu conteúdo interno NÃO é cópia duplicada da agenda de 04/11 — a tabela de atividades é própria e específica para 24/11 (validação de fluxo de internação, protocolo de deterioração clínica/NEWS-PEWS, passagem de plantão, apresentação de plano de ação, reunião TI/SBAR, acompanhamento EH), das 08:00 às 17:00. Consultores no cabeçalho: Camila Maia e Emerson Hoffmann; Cronograma Mensal lista apenas 'Emerson' para este período — mesma divergência de nomenclatura já observada em 04/11, ainda não resolvida (não tratado como Pendente, mesmo critério já aplicado a 04/11). Corrigido de 'Planejada' para 'Realizada' em 26/11/2026 (checagem de calendário, Passo 7): data já passada, sem evidência de cancelamento.",
-      "url": "https://drive.google.com/file/d/1Vm6ngkGQV5Y6-V64fq_xD-_zfZHFgnEM/view"
+      "url": "https://drive.google.com/file/d/1aCmTSoYwXusXvlxV0Op1xhuLrAK6Q2u_/view"
     },
     {
       "projeto": "HNSG",
@@ -4163,7 +4203,7 @@
       "ini": "08:00",
       "fim": "16:00",
       "obs": "ATUALIZADO em 16/11/2026: mesmo documento de 24/11 (emitido 09/11/2026), com tabela de atividades própria e específica para 25/11 (rotina de pré-alta, mapeamento de round multidisciplinar, mapeamento de custos, parametrização de sistema, acompanhamento NIR/EGA), das 08:00 às 16:00. Mesma divergência de nomenclatura de consultores observada em 24/11, ainda não resolvida. Corrigido de 'Planejada' para 'Realizada' em 26/11/2026 (checagem de calendário, Passo 7): data já passada, sem evidência de cancelamento.",
-      "url": "https://drive.google.com/file/d/1Vm6ngkGQV5Y6-V64fq_xD-_zfZHFgnEM/view"
+      "url": "https://drive.google.com/file/d/1aCmTSoYwXusXvlxV0Op1xhuLrAK6Q2u_/view"
     },
     {
       "projeto": "FSFA",
@@ -4503,7 +4543,7 @@
       "ini": "09:00",
       "fim": "17:00",
       "obs": "CORRIGIDO em 23/11/2026: horário de início real pela tabela interna é 09:00 (blocos 09:00-11:00, 11:00-12:00, 13:00-14:30, 14:30-15:00, 15:00-16:00, 16:00-17:00), não 08:30 como registrado em 16/11 — aquele '08:30' vinha do campo genérico do cabeçalho ('Período da agenda: 08h às 17h'), não da tabela, erro agora corrigido conforme a regra do projeto. Documento foi modificado em 18/11/2026 (após o corte de 16/11), mas o conteúdo lido não mostra cancelamento/reagendamento — mantém os mesmos 6 blocos já conhecidos. Cabeçalho cita Camila Maia e Walter Perez; NÃO confirma presença de 'André' — no bloco de fechamento aparece apenas 'Arthur' (Dr. Arthur, liderança local do hospital), mesmo padrão de risco já identificado antes. Nota de qualidade: rodapé de assinatura do documento está datado erroneamente '2025' em vez de '2026'. Corrigido de 'Planejada' para 'Realizada' em 26/11/2026 (checagem de calendário, Passo 7): data já passada, sem evidência de cancelamento.",
-      "url": "https://drive.google.com/file/d/1Oz3xEG41b_upnJKs7Km_Xg4ljDLDrcMC/view"
+      "url": "https://drive.google.com/file/d/1wLb27iVSQtKzVYRrhepyBWkKmbN-TY1Y/view"
     },
     {
       "projeto": "LRV",
