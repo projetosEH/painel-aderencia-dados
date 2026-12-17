@@ -1241,8 +1241,8 @@
       "data": "19/11",
       "status": "Realizada",
       "ini": "08:00",
-      "fim": "13:00",
-      "obs": "Ver observação de 18/11 — mesmo documento ('21. Agenda Visita HSR Nov.26.docx'). Tabela interna de quinta-feira 19/11/26: primeira atividade 08h (alinhamento com Coordenação de MH), última 13h (fechamento e ações propostas). Diverge do cabeçalho genérico '8:30h às 17:00h'; tabela interna prevalece. Corrigido de 'Planejada' para 'Realizada' em 23/11/2026 (checagem de calendário, Passo 7): data já passada; nenhuma evidência de cancelamento encontrada na varredura do Drive (agenda, atas, ou outros documentos modificados após a emissão).",
+      "fim": "14:00",
+      "obs": "Ver observação de 18/11 — mesmo documento ('21. Agenda Visita HSR Nov.26.docx'). Tabela interna de quinta-feira 19/11/26: primeira atividade 08h (alinhamento com Coordenação de MH), última 14h (fechamento e ações propostas). Diverge do cabeçalho genérico '8:30h às 17:00h'; tabela interna prevalece. Corrigido de 'Planejada' para 'Realizada' em 23/11/2026 (checagem de calendário, Passo 7): data já passada; nenhuma evidência de cancelamento encontrada na varredura do Drive (agenda, atas, ou outros documentos modificados após a emissão). CORRIGIDO em 17/12/2026: fim ajustado de 13:00 para 14:00 — a célula original da tabela diz 'Dia 13h 14- Fechamento e ações propostas', erro de digitação do cliente (faltou o hífen entre '13h' e '14h'). Leitura 13h-14h adotada por padronização com o formato usado no mesmo documento para outros blocos de horário (ex.: '18 - 19h' em 18/11). Pendente confirmação humana com a equipe do HSR se a dúvida persistir.",
       "url": "https://drive.google.com/file/d/1m62SaZyXxHGhCEKi2j9SY8E0EpqyZUf0/view"
     },
     {
